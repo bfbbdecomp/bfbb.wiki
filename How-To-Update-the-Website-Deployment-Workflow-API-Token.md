@@ -31,7 +31,7 @@ How to update the Personal Access Token:
 <img width="1178" height="235" alt="image" src="https://github.com/user-attachments/assets/40143890-a715-49f8-9e1a-d125ef67fcce" />
 
 * Generate the token and be ready to copy the token. You will no longer be able to access this token once you leave the page.
-* Now go to the bfbbdecomp/bfbb repository. And open the Settings tab.
+* Now go to the bfbbdecomp/bfbb repository and open the Settings tab.
 * Under "Secrets and Variables" select actions.
 
 <img width="490" height="270" alt="image" src="https://github.com/user-attachments/assets/d9af8368-8fc6-4095-9d8b-fd6e30a9b664" />
